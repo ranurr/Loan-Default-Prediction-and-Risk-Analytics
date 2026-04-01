@@ -1,0 +1,16 @@
+{
+  "total_loans": 34655,
+  "default_rate": 0.2188,
+  "avg_loan_amount": 14620.53,
+  "avg_income": 75221.04,
+  "best_model": "Logistic Regression",
+  "best_auc": 0.7189,
+  "lr_auc": 0.7189,
+  "rf_auc": 0.713,
+  "lr_accuracy": 0.7878,
+  "rf_accuracy": 0.7872,
+  "lr_precision": 0.568,
+  "rf_precision": 0.601,
+  "lr_recall": 0.124,
+  "rf_recall": 0.0805
+}
